@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Riddler</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">AI Riddler</h1>
+
+    <div class="scoreboard">
+      <div class="score-box user-box">
+        <div class="icon">👤</div>
+        <div>You</div>
+        <div id="user-score">0</div>
+      </div>
+      <div class="score-box ai-box">
+        <div class="icon">🤖</div>
+        <div>AI</div>
+        <div id="ai-score">0</div>
+      </div>
+    </div>
+
+    <div class="arena">
+      <h2>Challenge Arena</h2>
+      <div id="chat-box" class="chat-box"></div>
+
+	  <div class="input-section">
+	    <input type="text" id="answer-input" placeholder="Type your answer here..." />
+	    <div class="button-group">
+	      <button id="start-btn" class="btn btn-start">New Riddle</button>
+	      <button id="submit-btn" class="btn btn-submit">Submit Answer</button>
+	      <button id="hint-btn" class="btn btn-hint">Hint</button>
+	    </div>
+	  </div>
+
+    </div>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
